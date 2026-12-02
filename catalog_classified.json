@@ -5,8 +5,8 @@
     "description": "Affordable Care Act Federal Upper Limits (FUL) based on the weighted average of the most recently reported monthly average manufacturer price (AMP) for pharmaceutically and therapeutically equivalent multiple source drug products that are available for purchase by retail community pharmacies on a nationwide basis.",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-10-28T20:27:03Z",
-    "download_url": "https://download.medicaid.gov/data/aca-federal-upper-limits-10282026.csv",
+    "modified": "2026-11-25T17:36:00Z",
+    "download_url": "https://download.medicaid.gov/data/aca-federal-upper-limits-11242026.csv",
     "format": "csv",
     "keywords": [
       "Average Manufacturer Price (AMP)",
@@ -24,8 +24,8 @@
     "description": "Clotting Factor (CF) designation allows for a minimum rebate percentage of 17.1 percent of Average Manufacturer Price (AMP) for single source and innovator multiple source drugs.  ",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-10T23:04:00Z",
-    "download_url": "https://download.medicaid.gov/data/cf-drug-report-08092026.2.csv",
+    "modified": "2026-11-10T20:41:00Z",
+    "download_url": "https://download.medicaid.gov/data/cf-drug-report-11122026.csv",
     "format": "csv",
     "keywords": [
       "Drug Rebate Program"
@@ -56,8 +56,8 @@
     "description": "Drugs that have been reported under the Medicaid Drug Rebate Program along with an indication of whether or not the required Average Manufacturer Price (AMP) was reported for each drug. All drugs are identified in the file by the 11-digit National Drug Code, product name, labeler name, and reported (R) or not reported (NR).",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-13T19:19:00Z",
-    "download_url": "https://download.medicaid.gov/data/DrugAMPReportingMonthly062026.csv",
+    "modified": "2026-11-09T20:59:00Z",
+    "download_url": "https://download.medicaid.gov/data/DrugAMPReportingMonthly092026.csv",
     "format": "csv",
     "keywords": [
       "Average Manufacturer Price (AMP)"
@@ -74,8 +74,8 @@
     "description": "Drugs that have been reported under the Medicaid Drug Rebate Program along with an indication of whether or not the required Average Manufacturer Price (AMP) was reported for each drug. All drugs are identified in the file by the 11-digit National Drug Code, product name, labeler name, and reported (R) or not reported (NR).",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-14T17:04:00Z",
-    "download_url": "https://download.medicaid.gov/data/DrugAMPReportingQuarterly-2q2026.csv",
+    "modified": "2026-11-06T23:40:00Z",
+    "download_url": "https://download.medicaid.gov/data/DrugAMPReportingQuarterly-3q2026.csv",
     "format": "csv",
     "keywords": [
       "Average Manufacturer Price (AMP)"
@@ -92,8 +92,8 @@
     "description": "Drug Manufacturer Contact Information contains Optional Effective Date, Termination Date (if applicable), and Legal, Invoice and Technical Contact information for each drug company participating in the Medicaid Drug Rebate Program. For more information see: https://www.medicaid.gov/medicaid/prescription-drugs/medicaid-drug-rebate-program/index.html",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-13T17:21:00Z",
-    "download_url": "https://download.medicaid.gov/data/2q2026-labeler-contacts.csv",
+    "modified": "2026-11-10T15:37:00Z",
+    "download_url": "https://download.medicaid.gov/data/3Q2026LabelerContacts.csv",
     "format": "csv",
     "keywords": [
       "Drug Manufacturer Contacts"
@@ -110,8 +110,8 @@
     "description": "Active drugs that have been reported by participating drug manufacturers under the Medicaid Drug Rebate Program. All drugs are identified by National Drug Code (NDC), unit type, units per package size, product name, Food and Drug Administration (FDA) approval date, the date the drug entered the market, plus indicators to show whether the drug is an innovator or non-innovator drug; whether it is available by prescription or over-the-counter (OTC); the FDA therapeutic equivalency code; and the Drug Efficacy Study Implementation (DESI) rating and termination date. Each quarter posted represents a snapshot of data in the system at that time and is not updated by subsequent changes.",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-13T19:54:00Z",
-    "download_url": "https://download.medicaid.gov/data/drugproducts-q2-2026.csv",
+    "modified": "2026-11-09T20:54:00Z",
+    "download_url": "https://download.medicaid.gov/data/drugproducts-q3-2026.csv",
     "format": "csv",
     "keywords": [
       "Drug Rebate Program"
@@ -135,8 +135,8 @@
     "description": "Exclusively Pediatric (EP) designation allows for a minimum rebate percentage of 17.1 percent of Average Manufacturer Price (AMP) for single source and innovator multiple source drugs.  ",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-10T23:03:00Z",
-    "download_url": "https://download.medicaid.gov/data/ep-drugs-08092026.2.csv",
+    "modified": "2026-11-10T20:40:00Z",
+    "download_url": "https://download.medicaid.gov/data/ep-drugs-11122026.csv",
     "format": "csv",
     "keywords": [
       "Drug Rebate Program"
@@ -151,8 +151,8 @@
     "description": "The tables below display new National Average Drug Acquisition Cost (NADAC) rates, sorted by Drug Product and Date. The drug products listed have not had a NADAC rate in the past.",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-10-26T15:29:00Z",
-    "download_url": "https://download.medicaid.gov/data/first-time-nadac-10212026.csv",
+    "modified": "2026-11-20T16:29:00Z",
+    "download_url": "https://download.medicaid.gov/data/first-time-nadac-11202026.csv",
     "format": "csv",
     "keywords": [
       "National Average Drug Acquisition Cost (NADAC)"
@@ -169,8 +169,8 @@
     "description": "Contains each state's policy, rebate and technical contact information for the Medicaid Drug Rebate Program. Updated quarterly.",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-08-13T16:48:00Z",
-    "download_url": "https://download.medicaid.gov/data/2Q2026StateContacts.csv",
+    "modified": "2026-11-06T17:48:00Z",
+    "download_url": "https://download.medicaid.gov/data/3Q2026StateContacts.csv",
     "format": "csv",
     "keywords": [
       "Quarterly State Contact File"
@@ -421,8 +421,8 @@
     "description": "National Average Drug Acquisition Cost (NADAC) weekly reference data for the calendar year.",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-10-27T11:30:01Z",
-    "download_url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-10-28-2026.csv",
+    "modified": "2026-11-30T18:07:00Z",
+    "download_url": "https://download.medicaid.gov/data/nadac-national-average-drug-acquisition-cost-12-02-2026.csv",
     "format": "csv",
     "keywords": [
       "National Average Drug Acquisition Cost (NADAC)"
@@ -439,8 +439,8 @@
     "description": "The NADAC Weekly Comparison identifies the drug products with current NADAC rates that are replaced with new NADAC rates.  Other changes (e.g. NDC additions and terminations) to the NADAC file are not reflected in this comparison.\n\nNote: Effective Date was not recorded in the dataset until 6/7/2017",
     "category": "Drug Pricing & Utilization",
     "cadence": "Unknown",
-    "modified": "2026-10-27T11:31:06Z",
-    "download_url": "https://download.medicaid.gov/data/nadac-comparison-10-28-2026.csv",
+    "modified": "2026-11-30T18:15:00Z",
+    "download_url": "https://download.medicaid.gov/data/nadac-comparison-12-02-2026.csv",
     "format": "csv",
     "keywords": [
       "National Average Drug Acquisition Cost (NADAC)",
@@ -1385,8 +1385,8 @@
     "description": "Drug utilization data are reported by states for covered outpatient drugs that are paid for by state Medicaid agencies since the start of the Medicaid Drug Rebate Program. The data includes state, drug name, National Drug Code, number of prescriptions and dollars reimbursed. Data descriptions are available on Medicaid.gov: https://www.medicaid.gov/medicaid/prescription-drugs/state-drug-utilization-data/state-drug-utilization-data-faq/index.html",
     "category": "Drug Pricing & Utilization",
     "cadence": "Decennial",
-    "modified": "2026-07-10T21:08:05Z",
-    "download_url": "https://download.medicaid.gov/data/sdud2026_updated072026.csv",
+    "modified": "2026-11-24T18:57:05Z",
+    "download_url": "https://download.medicaid.gov/data/sdud2026_updated11242026.csv",
     "format": "csv",
     "keywords": [
       "Pharmacy",
@@ -1615,8 +1615,8 @@
     "description": "All states (including the District of Columbia) provide data to the Centers for Medicare &amp; Medicaid Services (CMS) on a range of Medicaid and Children\u2019s Health Insurance Program (CHIP) eligibility and enrollment metrics. These data reflect state-reported information on Medicaid and CHIP eligibility renewals initiated and scheduled for completion during the reporting period. In addition to reporting the outcomes of renewals at the end of each reporting period, states also provide an update on renewals that were reported pending as of the end of a reporting period. For more information on these data, see Sections II and III of the <a href=\"https://www.medicaid.gov/resources-for-states/downloads/ep-data-specs-v5.pdf\">Eligibility Processing Data Report specifications</a>. <br />\n<b>Notes:</b><br /> Georgia reported data for individuals who continue to be eligible following a change in circumstances and were granted a new 12-month eligibility period during the reporting period, along with data on individuals due for renewal in the month.<br />\nNorth Carolina reports renewal outcomes for only initiated renewals scheduled for completion in the report month, and as such, the data do not reflect renewals that should have been completed in the reporting period that the state was unable to initiate by the end of the report month.",
     "category": "Eligibility & Enrollment Policy",
     "cadence": "Monthly",
-    "modified": "2026-10-30T18:00:00Z",
-    "download_url": "https://download.medicaid.gov/data/renewal-dataset-october-2026-release.csv",
+    "modified": "2026-11-30T19:00:00Z",
+    "download_url": "https://download.medicaid.gov/data/renewal-dataset-november-2026-release.csv",
     "format": "csv",
     "keywords": [
       "Medicaid",
@@ -1874,8 +1874,8 @@
     "description": "All states (including the District of Columbia) are required to provide data to The Centers for Medicare &amp; Medicaid Services (CMS) on a range of Medicaid and Children\u2019s Health Insurance Program (CHIP) indicators related to key application, eligibility, enrollment and call center processes. These data reflect enrollment activity for all populations receiving comprehensive Medicaid and CHIP benefits in all states, as well as state program performance.<br />\nStates submit this data via the Performance Indicator dataset. Further information about this dataset is available at:  <a href=\"https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/performance-indicator-technical-assistance/index.html\">https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-chip-enrollment-data/performance-indicator-technical-assistance/index.html</a>.",
     "category": "Enrollment",
     "cadence": "Monthly",
-    "modified": "2026-10-30T18:00:00Z",
-    "download_url": "https://download.medicaid.gov/data/pi-dataset-october-2026-release.csv",
+    "modified": "2026-11-30T19:00:00Z",
+    "download_url": "https://download.medicaid.gov/data/pi-dataset-november-2026-release.csv",
     "format": "csv",
     "keywords": [
       "Child Enrollment",
@@ -2643,22 +2643,6 @@
     "theme": [
       "Uncategorized"
     ],
-    "notes": "",
-    "relationships": []
-  },
-  {
-    "title": "State Medicaid and CHIP- Map",
-    "identifier": "84922793-8c53-4e1a-8e4d-edf6d5e8bb3b",
-    "description": "Monthly staging - do not delete",
-    "category": "Other",
-    "cadence": "Unknown",
-    "modified": "2026-10-30T16:00:00Z",
-    "download_url": "https://download.medicaid.gov/data/pi-dataset-october-2026-release.csv",
-    "format": "csv",
-    "keywords": [
-      "Medicaid"
-    ],
-    "theme": [],
     "notes": "",
     "relationships": []
   },
@@ -3471,6 +3455,23 @@
     ],
     "theme": [],
     "notes": "Inventory of state Medicaid IT systems (MMIS, E&E, pharmacy, etc.) with vendor and module information.",
+    "relationships": [],
+    "_removed_from_source": true
+  },
+  {
+    "title": "State Medicaid and CHIP- Map",
+    "identifier": "84922793-8c53-4e1a-8e4d-edf6d5e8bb3b",
+    "description": "Monthly staging - do not delete",
+    "category": "Other",
+    "cadence": "Unknown",
+    "modified": "2026-10-30T16:00:00Z",
+    "download_url": "https://download.medicaid.gov/data/pi-dataset-october-2026-release.csv",
+    "format": "csv",
+    "keywords": [
+      "Medicaid"
+    ],
+    "theme": [],
+    "notes": "",
     "relationships": [],
     "_removed_from_source": true
   }
